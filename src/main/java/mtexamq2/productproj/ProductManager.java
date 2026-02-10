@@ -11,6 +11,7 @@ package mtexamq2.productproj;
  */
 public class ProductManager {
 
+    // Calculates the product price after putting a discount.
     public double calculateDiscount(double cost, double percent) {
         return cost - (cost * percent / 100);
     }
